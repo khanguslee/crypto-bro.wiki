@@ -1,1 +1,2 @@
-Welcome to the crypto-bro wiki!
+# Crypto Bro Wiki
+
